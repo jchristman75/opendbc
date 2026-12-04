@@ -34,7 +34,7 @@ def _parsers(lim=0, pack_c=30.0, coolant_c=25.0, pack_current=0.0, charge_limit_
     "MtrTracData_1_FD1": {"MtrTrac2_I_Actl": 0.0},
   }
   cam = {"Traffic_RecognitnData": {"TsrVLim1MsgTxt_D_Rq": 0, "TsrVlUnitMsgTxt_D_Rq": 0}}
-  return NS(vl=pt), NS(vl=cam)
+  return NS(vl=pt), NS(vl=cam, ts_nanos={"LaneChange_Disp": {"LaneChgStat_D_Dsply": 0}})
 
 
 def _update(ext, **kw):
